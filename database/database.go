@@ -9,9 +9,9 @@ import (
 const (
 	host     = "localhost"
 	port     = 5432
-	user     = "postgres"
-	password = "postgres1"
-	dbname   = "postgres"
+	user     = "emerald"
+	password = "REMOVED"
+	dbname   = "prism"
 )
 
 func OpenDatabase() *sql.DB {
